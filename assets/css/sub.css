@@ -1,0 +1,354 @@
+.infobg {
+    animation: none;
+}
+
+.infobg.music { background-image: url("../images/music.gif"); }
+.infobg.film {
+    background-image: url("../images/info_bg.png");
+    mix-blend-mode: screen;
+    animation: backgroundScroll 45s linear infinite;
+}
+
+.spinborder {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-image: url("../images/spin_border.gif");
+    background-repeat: repeat;
+    will-change: transform, filter;
+    z-index: -1;
+    animation: spinUp 8s linear infinite;
+}
+
+@keyframes spinUp {
+    from { background-position: 0px 0px; }
+    to { background-position: 0px -128px; }
+}
+.infobg.tv-anime { background-image: url("../images/tv-anime.gif"); }
+.infobg.words { background-image: url("../images/words.gif"); }
+.infobg.video-games { background-image: url("../images/video-games.gif"); }
+.infobg.psychology { background-image: url("../images/psychology.gif"); }
+.infobg.music-ambient { background-image: url("../images/music-ambient.gif"); }
+.infobg.music-electronic { background-image: url("../images/music-electronic.gif"); }
+.infobg.music-folk { background-image: url("../images/music-folk.gif"); }
+.infobg.music-hip-hop-rap { background-image: url("../images/music-hip-hop-rap.gif"); }
+.infobg.music-jazz { background-image: url("../images/music-jazz.gif"); }
+.infobg.music-metal { background-image: url("../images/music-metal.gif"); }
+.infobg.music-pop { background-image: url("../images/music-pop.gif"); }
+.infobg.music-rock { background-image: url("../images/music-rock.gif"); }
+.infobg.music-other { background-image: url("../images/music-other.gif"); }
+
+.center {
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.center p {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.center.wide {
+    max-width: 860px;
+}
+
+.sidebar-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 0 30px;
+    text-align: left;
+}
+
+.sidebar {
+    flex: 0 0 190px;
+    position: sticky;
+    top: 20px;
+    border: 2px solid #FFFFFF;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px 0;
+}
+
+.sidebar h3 {
+    margin: 0 0 6px;
+    padding: 0 16px;
+    font-size: 16px;
+    text-transform: lowercase;
+    opacity: 0.7;
+}
+
+.sidebar .genres ul {
+    margin: 0;
+}
+
+.sidebar .genres li {
+    margin: 2px 0;
+}
+
+.sidebar .genres a {
+    display: block;
+    font-size: 18px;
+    padding: 4px 16px;
+}
+
+.sidebar .genres a:hover {
+    transform: none;
+    padding-left: 22px;
+}
+
+.sidebar .genres a.current {
+    border-color: #FFFFFF;
+    background: #000000;
+}
+
+/* Subgenres: collapsed unless you're on the parent genre or one of its subgenres */
+.sidebar .genres li > ul {
+    display: none;
+    list-style: none;
+    margin: 2px 0 8px 18px;
+    padding: 0 0 0 6px;
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.sidebar .genres li.open > ul {
+    display: block;
+}
+
+.sidebar .genres li.has-sub > a::after {
+    content: "\25B8";
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 0.75em;
+    opacity: 0.6;
+    transition: transform 0.2s;
+}
+
+.sidebar .genres li.has-sub.open > a::after {
+    transform: rotate(90deg);
+}
+
+.sidebar .genres li > ul a {
+    font-size: 15px;
+    padding: 3px 12px;
+    opacity: 0.85;
+}
+
+.sidebar .genres li > ul a:hover,
+.sidebar .genres li > ul a.current {
+    opacity: 1;
+}
+
+.sidebar-layout .content {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.sidebar-layout .content p {
+    margin: 0 0 16px;
+}
+
+.md p.listen {
+    margin-top: -14px;
+    margin-bottom: 8px;
+    text-align: right;
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.md p.listen a {
+    color: #FFFFFF;
+}
+
+.star {
+    color: #FFD23F;
+}
+
+.md hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    margin: 32px 0 24px;
+}
+
+@media screen and (max-width: 700px) {
+    .center.wide {
+        width: auto;
+        margin: 12px 8px;
+        padding: 20px 14px;
+    }
+
+    .center.wide h2 {
+        margin-top: 0;
+    }
+
+    .sidebar-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .sidebar {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        flex-basis: auto;
+        border: 2px solid #FFFFFF;
+        background: url("../images/divbg.gif");
+        background-size: 16px;
+        margin: 0;
+        padding: 8px 10px 10px;
+    }
+
+    .sidebar h3 {
+        padding: 0;
+        text-align: center;
+    }
+
+    .sidebar .genres ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .sidebar .genres li {
+        margin: 0;
+    }
+
+    .sidebar .genres a {
+        font-size: 15px;
+        padding: 6px 12px;
+        border-color: #FFFFFF;
+        border-radius: 999px;
+        background: rgba(0, 0, 0, 0.6);
+        white-space: nowrap;
+    }
+
+    .sidebar .genres a:hover,
+    .sidebar .genres a.current {
+        padding-left: 12px;
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    /* Yellow is unreadable on the white hover/current pill */
+    .sidebar .genres a:hover .star,
+    .sidebar .genres a.current .star {
+        color: #B8860B;
+    }
+
+    /* Subgenres become a second row of smaller pills under the main ones */
+    .sidebar .genres li.open {
+        display: contents;
+    }
+
+    .sidebar .genres li.open > ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+        order: 1;
+        flex-basis: 100%;
+        margin: 4px 0 0;
+        padding: 10px 0 0;
+        border-left: none;
+        border-top: 1px dashed rgba(255, 255, 255, 0.4);
+    }
+
+    .sidebar .genres li > ul a {
+        font-size: 13px;
+        padding: 4px 12px;
+        border-width: 1px;
+    }
+
+    .sidebar-layout .content {
+        overflow-wrap: break-word;
+        -webkit-mask-image: linear-gradient(to bottom, transparent var(--fade-start, -100px), #000 calc(var(--fade-start, -100px) + 35px));
+        mask-image: linear-gradient(to bottom, transparent var(--fade-start, -100px), #000 calc(var(--fade-start, -100px) + 35px));
+    }
+}
+
+.genres ul {
+    list-style: none;
+    margin: 25px auto;
+    padding: 0;
+}
+
+.genres li {
+    margin: 10px 0;
+}
+
+.genres a {
+    display: inline-block;
+    font-size: 22px;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 4px 20px;
+    border: 2px solid transparent;
+    transition: transform 0.2s, border-color 0.2s, background 0.2s, padding 0.2s;
+}
+
+.genres a:hover {
+    border-color: #FFFFFF;
+    background: #000000;
+    transform: scale(1.1);
+}
+
+figure {
+    margin: 20px 0;
+}
+
+details.graph {
+    margin: 0 0 16px;
+}
+
+details.graph summary {
+    display: inline-block;
+    cursor: pointer;
+    list-style: none;
+    padding: 6px 14px;
+    border: 2px solid #FFFFFF;
+    background: rgba(0, 0, 0, 0.6);
+    transition: background 0.2s, color 0.2s;
+}
+
+details.graph summary::-webkit-details-marker {
+    display: none;
+}
+
+details.graph summary::before {
+    content: "\25B8";
+    display: inline-block;
+    margin-right: 8px;
+    transition: transform 0.2s;
+}
+
+details.graph[open] summary::before {
+    transform: rotate(90deg);
+}
+
+details.graph summary:hover {
+    background: #FFFFFF;
+    color: #000000;
+}
+
+details.graph summary + p {
+    margin-top: 14px;
+}
+
+details.graph em {
+    font-size: 14px;
+}
+
+figcaption {
+    font-size: 14px;
+    font-style: italic;
+    padding-top: 8px;
+}
+
+.back a {
+    color: #FFFFFF;
+}

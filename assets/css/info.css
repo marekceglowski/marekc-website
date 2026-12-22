@@ -21,24 +21,11 @@ body {
     position:fixed;
     top:0px;
     left:0px;
-    background-image: url("../images/info_bg.png");
+    background-image: url("../images/space_bg.gif");
     background-repeat: repeat;
     will-change: transform, filter;
     z-index:-2;
-    mix-blend-mode: screen;
-    animation: backgroundScroll 45s linear infinite;
-}
-.spinborder {
-	width: 100%;
-	height: 100%;
-	background-repeat: repeat;
-	position:fixed;
-	top:0px;
-	left:0px;
-	background-image: url("../images/spin_border.gif");
-	will-change: transform, filter;
-	z-index:-1;
-    animation: backgroundScroll2 40s linear infinite;
+    animation: spaceScroll 240s linear infinite;
 }
 
 .center {
@@ -144,6 +131,11 @@ a {
     }
 }
 
+@keyframes spaceScroll {
+    from {background-position: 0px 0px;}
+    to {background-position: -608px -468px;}
+}
+
 @keyframes backgroundScroll {
     0% {background-position:0px 0px;}
     25% {background-position:-80px -80px;}
@@ -152,14 +144,3 @@ a {
     100% {background-position: -256px -256px;}
 }
     
-@keyframes backgroundScroll2 {
-    0% {background-position:0px 0px;}
-    12.5% {background-position:0px -128px;}
-    25% {background-position:0px -128px;}
-    37.5% {background-position:-128px -128px;}
-    50% {background-position: -128px -128px;}
-    62.5% {background-position: -128px 0px;}
-    75% {background-position: -128px 0px;}
-    87.5% {background-position: 0px 0px;}
-    100% {background-position: 0px 0px;}
-}

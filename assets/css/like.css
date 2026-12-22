@@ -1,0 +1,59 @@
+.infobg {
+    animation: none;
+}
+
+.infobg.like {
+    background-image: url("../images/trees.gif");
+}
+
+.infobg.made {
+    background-image: url("../images/made.gif");
+}
+
+.center {
+    width: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.likelist {
+    list-style: none;
+    margin: 30px auto;
+    padding: 0;
+}
+
+.likelist li {
+    margin: 18px 0;
+}
+
+.likelist a {
+    display: inline-block;
+    font-size: 28px;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 6px 30px;
+    border: 2px solid transparent;
+    transition: transform 0.4s, border-color 0.4s, background 0.4s;
+}
+
+.likelist a:hover {
+    border-color: #FFFFFF;
+    background: #000000;
+    transform: scale(1.15);
+    animation: pulse 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        border-color: rgba(255, 255, 255, 1);
+        background: rgba(0, 0, 0, 1);
+    }
+    to {
+        border-color: rgba(255, 255, 255, 0.15);
+        background: rgba(0, 0, 0, 0.15);
+    }
+}
+
+.back a {
+    color: #FFFFFF;
+}
