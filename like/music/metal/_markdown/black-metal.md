@@ -1,4 +1,6 @@
-Most of the metal I like tends to have some black metal in it. I love the hypnotic drumming, tremolo riffs, and brooding atmosphere. It's immersive and deeply emotional and connects me to a cathartic sense of isolation, darkness, and intensity.
+Black metal immerses me in a cathartic sense of darkness, intensity, and isolation. In it, I explore emotional and spiritual responses to mortality, evil, chaos, destruction, disgust, fear, and pain.
+
+It evokes a brooding, otherworldly presence deep in the furthest void of my soul. Black metal has helped me develop a relationship with this darkness, transforming suffering into significant and rewarding experiences I previously never thought possible. I've grown to appreciate the demon on my shoulder and understand that trying to suppress and destroy that part of myself is impossible, and attempting to do only blinds me to its influence.
 
 Here are some of my favorites:
 
@@ -10,13 +12,27 @@ Here are some of my favorites:
 
 [listen on Bandcamp ↗](https://lurkerofchalice.bandcamp.com/album/lurker-of-chalice)
 
-Of course the first album I selected is unique amongst black metal, and all metal for that matter. But I categorize it under black metal as I find it just fits here best for me.
+This album helped me process the darkest periods in my life and has become a special companion for when I want to disconnect from the external and descend into my internal void-world. It's unfathomably dark and vastly empty there, but it's also safe and comforting and protective.
 
-This is my most listened metal album by far.
+In this space, I feel sad, I feel angry, and I feel numb. Death is a welcome and familiar entity that passes through here from time to time. It helps me find acceptance and agency in parts of life where I feel powerless. It's one I still turn to when I want to sit with grief.
 
-I listen when I am sad. I listen when I am angry. I listen when I want to disconnect from the external and go deep into my internal void-world. It's comfortable here in this dark and empty realm. It's safe to grieve. It's safe to feel whatever I feel.
+I also find the music itself extremely unique and perfectly crafted. I put it in the black metal category as it has the most overlap in style and theme for me, but it is unlike anything else. Not only is it profoundly original, but also beautifully written and performed.
 
-When life gets tough, like really fucking tough, I hide in this album. It's a challenging listen if you aren't into this kind of music, but for me, it's special.
+---
+
+## Burzum - Filosofem (1996)
+
+![Filosofem album cover](../../../../assets/images/album-art/filosofem.jpg)
+
+[listen on YouTube ↗](https://www.youtube.com/watch?v=iMQGOwl3NKc)
+
+I vehemently disapprove of the artist's hateful political and philosophical views, but simultaneously have connected deeply with his music. I see that contradiction as valid.
+
+This album has helped me explore concepts of evil, hate, disconnection, boundaries, and nature. It evokes a feeling of something dark, mysterious and primal. A presence in the night, deep in thickest woods, far from any semblance of civilization.
+
+There was a dark time in my life where I was listening to this album (and Hvis lyset tar oss) quite frequently and it helped me make sense of what I was going through. I'm long past that, and don't listen nearly as often, but come back to it on occassion when I want to connect with that time or part of me.
+
+This album has spawned a whole subgenre within black metal that explores atmosphere, and there are many direct Burzum "knock-offs", but personally I haven't found any other album that has been able to capture that energy to the degree that this one has.
 
 ---
 
@@ -26,7 +42,7 @@ When life gets tough, like really fucking tough, I hide in this album. It's a ch
 
 [listen on Bandcamp ↗](https://profoundlorerecords.bandcamp.com/album/scar-sighted)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+(under construction)
 
 ---
 
@@ -36,15 +52,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://mizmor.bandcamp.com/album/yodh)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
----
-
-## Burzum - Filosofem (1996)
-
-![Filosofem album cover](../../../../assets/images/album-art/filosofem.jpg)
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -52,7 +60,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ![Demo album cover](../../../../assets/images/album-art/demo.jpg)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -62,7 +70,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://sannhet.bandcamp.com/album/known-flood)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -72,7 +80,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://krallice.bandcamp.com/album/lo-m)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -82,7 +90,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://hopedrone.bandcamp.com/album/hope-drone)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -92,7 +100,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://misthyrming.bandcamp.com/album/s-ngvar-elds-og-rei-u)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -102,7 +110,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://skaphe.bandcamp.com/album/sk-phe)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -112,4 +120,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://fuath-northernsilence.bandcamp.com/album/i)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
+
+---
+
+## Sutekh Hexen - Sutekh Hexen (2019)

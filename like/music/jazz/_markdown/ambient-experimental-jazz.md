@@ -1,4 +1,12 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+The world of "ambient jazz" is a special one to me. It connects me to something intimate and raw within myself. A sense of beauty, awe, longing, depth. It tunes my cold, drab heart to the poetry, romance, and spirit in all things. It's a safe place to yearn, to feel, and to sense.
+
+The music can serve a functional purpose. Setting a mood while writing, cleaning, sitting, thinking. I've used it to knock me out of my analytical mind and thrust me into a more emotional plane on my drives home from work.
+
+But some of my most memorable listens were late-night drives from ex-lover's homes. Sitting at a red light at 2:00am, watching the rain hit pavement, truly alone with myself. Deeply alone and probably even lonely, given the juxtaposition to the emotional entanglement mere minutes prior. It was intimate and moving, and gave meaning to the solitude.
+
+"Experimental jazz" can mean anything, but I've included it here due to the common overlap between it and what might be called ambient jazz. It also works as a catch-all for anything that doesn't fit in the other categories I've listed.
+
+As you may notice from browsing the other pages, exploration of uncharted emotional and artistic territory is a meaningful pursuit for me. It is something I love and have loved and will continue to love. Jazz as a medium for that is certainly no exception.
 
 Here are some of my favorites:
 
@@ -6,9 +14,13 @@ Here are some of my favorites:
 
 ![Heights album cover](../../../../assets/images/album-art/heights.jpg)
 
-<!-- [listen on Bandcamp ↗](https://) -->
+[listen on YouTube ↗](https://www.youtube.com/playlist?list=OLAK5uy_mS4WkXRCzVrpz_POs5DP6w6TG5iaiOhZE)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Soft, pillow-y, tender, intimate, warm.
+
+This album slows me down and lets the rigid gears of thought take a breath. I find myself sinking deeper and deeper. It wraps around and comforts me. Finally, I rest in sanctum of solitary passion. And from this place, I peer out into the stars and feel the intimate distance between myself and everything else. The universe grows twice as large, yet I gaze into it as I would a model sitting on the table.
+
+This album has been a trusty companion during some of the more soulful moments in my life.
 
 ---
 
@@ -16,9 +28,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ![Uhlmann Johnson Wilkes album cover](../../../../assets/images/album-art/uhlmann-johnson-wilkes.jpg)
 
-<!-- [listen on Bandcamp ↗](https://) -->
+[listen on Bandcamp ↗](https://intlanthem.bandcamp.com/album/uhlmann-johnson-wilkes)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -28,7 +40,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://samgendelsamwilkes.bandcamp.com/album/the-doober)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -38,7 +50,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://nalasinephro.bandcamp.com/album/endlessness)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -48,7 +60,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://josephshabason.bandcamp.com/album/aytche)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -58,7 +70,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://bremer-mccoy.bandcamp.com/album/utopia)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -68,7 +80,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://floatingpoints.bandcamp.com/album/promises)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -78,7 +90,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://louiscole.bandcamp.com/album/some-unused-songs)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -88,7 +100,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://intlanthem.bandcamp.com/album/the-closest-thing-to-silence)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)
 
 ---
 
@@ -98,4 +110,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [listen on Bandcamp ↗](https://thenecks2.bandcamp.com/album/hanging-gardens)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+(under construction)

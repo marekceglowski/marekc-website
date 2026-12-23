@@ -2,6 +2,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Here are some of my favorites:
 
+---
+
 ## Forn - Weltschmerz EP (2015)
 
 ![Weltschmerz EP album cover](../../../../assets/images/album-art/weltschmerz-ep.jpg)
