@@ -26,10 +26,10 @@
             if (a.textContent.indexOf('\u2605') === -1) return;
             a.innerHTML = a.innerHTML.replace(/\s*\u2605/g, ' <span class="star" role="img" aria-label="favorite">\u2605</span>');
         });
-        // A paragraph that's just a "listen on ..." link gets compact, right-aligned styling.
+        // A paragraph that's just a "listen on ..." / "watch trailer ..." link gets compact, right-aligned styling.
         el.querySelectorAll('p').forEach(function (p) {
             var a = p.querySelector('a');
-            if (a && p.childElementCount === 1 && p.textContent.trim() === a.textContent.trim() && /^listen\b/i.test(a.textContent.trim())) {
+            if (a && p.childElementCount === 1 && p.textContent.trim() === a.textContent.trim() && /^(listen|watch)\b/i.test(a.textContent.trim())) {
                 p.classList.add('listen');
             }
         });

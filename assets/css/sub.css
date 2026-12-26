@@ -166,6 +166,13 @@
     color: #FFD23F;
 }
 
+/* Film posters are 2:3, so cap their width to keep them from towering */
+.md p:has(> img[src*="/posters/"]) {
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .md hr {
     border: none;
     border-top: 1px solid rgba(255, 255, 255, 0.35);

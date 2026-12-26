@@ -4,18 +4,27 @@
 <head>
     <title>film - marek c</title>
     <link rel="stylesheet" href="../../assets/css/info.css?v=4">
-    <link rel="stylesheet" href="../../assets/css/sub.css?v=22">
+    <link rel="stylesheet" href="../../assets/css/sub.css?v=24">
 </head>
 <html>
     <body>
         <div class="infobg film"></div>
         <div class="spinborder"></div>
-        <div class="center">
+        <div class="center wide">
             <h2>film</h2>
+            <div class="sidebar-layout">
+            <nav class="sidebar" aria-label="Film categories">
+                <h3>categories</h3>
+                <div class="md genres" data-src="_markdown/categories.md"></div>
+            </nav>
+            <div class="content">
             <div class="md" data-src="_markdown/film.md"></div>
+            </div>
+            </div>
             <p class="back"><a href="../like.html">&larr; back to stuff i like</a></p>
         </div>
         <script src="../../assets/js/marked.umd.js"></script>
         <script src="../../assets/js/md.js"></script>
+        <script src="../../assets/js/sidebar.js"></script>
     </body>
 </html>

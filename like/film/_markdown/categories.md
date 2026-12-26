@@ -1,0 +1,6 @@
+- [Transcendental](../transcendental.html)
+- [Slice of Life](../slice-of-life.html)
+- [Metafiction & Documentary](../metafiction-documentary.html)
+- [Love & Longing](../love-longing.html)
+- [Realist Drama](../realist-drama.html)
+- [Action/Adventure/Thriller](../action-adventure-thriller.html)
