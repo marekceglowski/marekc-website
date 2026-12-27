@@ -1,0 +1,7 @@
+- [Platformers](../platformers.html)
+- [RPG/Adventure & Open World](../rpg-adventure-open-world.html)
+- [Action & Shooter](../action-shooter.html)
+- [Couch Multiplayer](../couch-multiplayer.html)
+- [MMORPG & PC Classics](../mmorpg-pc-classics.html)
+- [Sandbox & Cozy](../sandbox-cozy.html)
+- [Puzzle & Story](../puzzle-story.html)

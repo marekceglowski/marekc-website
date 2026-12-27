@@ -1,0 +1,5 @@
+- [Speculative & Dystopian](../speculative-dystopian.html)
+- [Fantasy & Horror](../fantasy-horror.html)
+- [Literary Fiction](../literary-fiction.html)
+- [Memoir](../memoir.html)
+- [Psychology & Mind](../psychology-mind.html)

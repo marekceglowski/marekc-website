@@ -4,7 +4,7 @@
 
 .infobg.like {
     /* 512px image shown at 256px: pixel-perfect on 2x (high-DPI) screens */
-    background-image: url("../images/like.png");
+    background-image: url("../images/like-cutout.png");
     background-size: 256px 256px;
     /* Extend 48px past every edge so the orbit never reveals a gap */
     top: -48px;
@@ -14,6 +14,30 @@
     /* steps(1) jumps between keyframes, and every keyframe sits on the 0.5px grid,
        so the motion stays pixel-aligned on 2x screens (no shimmer). */
     animation: likeOrbit 30s steps(1) infinite;
+}
+
+/* Squiggle layer drifting horizontally behind the orbiting like-cutout.png (whose black is transparent).
+   Spans one extra tile so the loop is seamless; steps(256) keeps every frame on the 0.5px grid. */
+.squiggles {
+    position: fixed;
+    top: 0;
+    left: -128px;
+    width: calc(100% + 128px);
+    height: 100%;
+    background-image: url("../images/squiggles.png");
+    background-repeat: repeat;
+    background-size: 128px 128px;
+    /* The body's solid black shows through behind this */
+    opacity: 0.7;
+    z-index: -3;
+    pointer-events: none;
+    will-change: transform;
+    animation: squiggleDrift 20s steps(256) infinite;
+}
+
+@keyframes squiggleDrift {
+    from { transform: translateX(0); }
+    to { transform: translateX(128px); }
 }
 
 /* Circular drift, radius 48px, 600 points (~0.5px apart). Generated; to change radius/speed, regenerate. */
