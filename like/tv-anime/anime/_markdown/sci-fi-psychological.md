@@ -2,6 +2,16 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Here are some of my favorites:
 
+## Legend of the Galactic Heroes (1988)
+
+![Legend of the Galactic Heroes poster](../../../../assets/images/posters/legend-of-the-galactic-heroes.jpg)
+
+[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=Ou37P25tjJY)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+---
+
 ## Neon Genesis Evangelion (1995)
 
 *created by Hideaki Anno*
@@ -43,15 +53,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ![Memories poster](../../../../assets/images/posters/memories.jpg)
 
 [watch trailer on YouTube ↗](https://www.youtube.com/watch?v=cAMWZfdwZI4)
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
----
-
-## Legend of the Galactic Heroes (1988)
-
-![Legend of the Galactic Heroes poster](../../../../assets/images/posters/legend-of-the-galactic-heroes.jpg)
-
-[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=Ou37P25tjJY)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

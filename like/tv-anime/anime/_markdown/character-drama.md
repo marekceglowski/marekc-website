@@ -2,16 +2,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Here are some of my favorites:
 
-## Nana (2006)
-
-![Nana poster](../../../../assets/images/posters/nana.jpg)
-
-[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=Tad-n4Xh3nI)
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
----
-
 ## Ping Pong the Animation (2014)
 
 ![Ping Pong the Animation poster](../../../../assets/images/posters/ping-pong-the-animation.jpg)
@@ -22,21 +12,31 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ---
 
-## Shōwa Genroku Rakugo Shinjū (2016)
-
-![Shōwa Genroku Rakugo Shinjū poster](../../../../assets/images/posters/showa-genroku-rakugo-shinju.jpg)
-
-[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=WK5XlNWNfq4)
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
----
-
 ## Welcome to the N.H.K. (2006)
 
 ![Welcome to the N.H.K. poster](../../../../assets/images/posters/welcome-to-the-n-h-k.jpg)
 
 [watch trailer on YouTube ↗](https://www.youtube.com/watch?v=QYLsjJ8RThQ)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+---
+
+## Nana (2006)
+
+![Nana poster](../../../../assets/images/posters/nana.jpg)
+
+[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=Tad-n4Xh3nI)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+---
+
+## Descending Stories: Shōwa Genroku Rakugo Shinjū (2016)
+
+![Descending Stories: Shōwa Genroku Rakugo Shinjū poster](../../../../assets/images/posters/descending-stories-showa-genroku-rakugo-shinju.jpg)
+
+[watch trailer on YouTube ↗](https://www.youtube.com/watch?v=WK5XlNWNfq4)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
