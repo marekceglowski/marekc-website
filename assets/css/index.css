@@ -43,7 +43,7 @@ body {
 } 
 
 .link, .link:visited {
-    font-size: 16px;
+    font-size: 20px;
     text-decoration: none;
     color: #FFFFFF;
     transition: 0.15s;
@@ -101,7 +101,7 @@ body {
 .center > div {
     position: relative;
     width: 100%;
-    height: 35px;
+    height: 39px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -114,7 +114,7 @@ body {
 
 .center > div > a:first-child {
     position: absolute;
-    left: 70px;
+    left: 50px;
     display: flex;
     width: 40px;
     justify-content: center;
